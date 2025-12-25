@@ -1,0 +1,7 @@
+{
+  "name": "Akshara Bāla Śiksha | అక్షర బాల శిక్ష",
+  "description": "An interactive Telugu learning platform for kids to master vocabulary through visuals, audio, and script practice.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
